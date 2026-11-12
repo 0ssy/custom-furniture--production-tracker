@@ -55,7 +55,7 @@
 
 	<section class="card" aria-labelledby="notes-heading">
 		<h2 id="notes-heading">Notes</h2>
-		<p class="notes">{{ get($item, 'notes', 'No notes have been added to this order.') }}</p>
+		<p class="notes"><?php echo get($item, 'notes', 'No notes have been added to this order.'); ?></p>
 	</section>
 </main>
 </body>
